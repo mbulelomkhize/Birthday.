@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="theme-color" content="#171126">
 <meta name="color-scheme" content="dark">
-<title>For Noluthando ✨</title>
+<title>For Bayanda NoMbulelo Mpanza ✨</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;1,9..144,400&family=Caveat:wght@500&display=swap" rel="stylesheet">
@@ -96,7 +96,7 @@ footer{text-align:center;padding:30px 0 10px;color:#cbbbd9;font-size:.95rem}
 <main class="wrap">
   <section class="hero">
     <div class="kicker">somebody made you a little universe</div>
-    <h1>Happy Birthday,<span class="name" id="nm" aria-label="Noluthando">Noluthando</span></h1>
+    <h1>Happy Birthday,<span class="name" id="nm" aria-label="Bayanda">Bayanda</span></h1>
     <p>Tonight the stars are showing off, because someone wonderful is celebrating another beautiful year. ✨</p>
     <button class="btn" onclick="go('env');celebrate()">Step into your sky ✨</button>
   </section>
@@ -149,7 +149,7 @@ const sky=$('sky');
 for(let i=0;i<90;i++){const s=document.createElement('span');s.className='star';s.textContent=Math.random()>.5?'✦':'·';s.style.cssText=`left:${Math.random()*100}%;top:${Math.random()*100}%;font-size:${8+Math.random()*15}px;animation-delay:${Math.random()*4}s`;s.style.setProperty('--dur',(1.5+Math.random()*3)+'s');sky.appendChild(s)}
 // name letters
 $('nm').textContent='';
-[...'Noluthando'].forEach((c,i)=>{const s=document.createElement('span');s.textContent=c;s.style.animationDelay=(.4+i*.09)+'s';s.setAttribute('aria-hidden','true');$('nm').appendChild(s)});
+[...'Bayanda'].forEach((c,i)=>{const s=document.createElement('span');s.textContent=c;s.style.animationDelay=(.4+i*.09)+'s';s.setAttribute('aria-hidden','true');$('nm').appendChild(s)});
 // effects
 function shoot(x,y){const e=document.createElement('i');e.className='shoot';e.style.left=(x??Math.random()*60)+'vw';e.style.top=(y??Math.random()*40)+'vh';document.body.appendChild(e);setTimeout(()=>e.remove(),1400)}
 setInterval(()=>{if(!rm&&Math.random()<.5)shoot()},4500);
@@ -159,7 +159,7 @@ function celebrate(){if(rm)return;for(let i=0;i<90;i++)setTimeout(()=>{const c=d
 let lt=0;addEventListener('pointermove',e=>{if(rm||Date.now()-lt<60)return;lt=Date.now();const t=document.createElement('i');t.className='trail';t.textContent='✦';t.style.left=e.clientX+'px';t.style.top=e.clientY+'px';document.body.appendChild(t);setTimeout(()=>t.remove(),800)});
 // constellation
 // letter
-const L=['Dear Noluthando,','On your special day, I just want to wish you all the happiness this world has to offer. I hope life surprises you in the most beautiful ways, that your efforts turn into achievements, and that your dreams slowly become your reality.','May you always have reasons to laugh until your cheeks hurt, people who genuinely care, and strength for the days that test you. May you never doubt that you deserve good things.','Thank you for being a wonderful friend. Enjoy every moment of your day: take pictures, make memories, eat that extra slice of cake and let yourself be celebrated!','Happy birthday once again! 💜'];
+const L=['Dear Bayanda NoMbulelo Mpanza,','On your special day, I just want to wish you all the happiness this world has to offer. I hope life surprises you in the most beautiful ways, that your efforts turn into achievements, and that your dreams slowly become your reality.','May you always have reasons to laugh until your cheeks hurt, people who genuinely care, and strength for the days that test you. May you never doubt that you deserve good things.','Thank you for being a wonderful friend. Enjoy every moment of your day: take pictures, make memories, eat that extra slice of cake and let yourself be celebrated!','Happy birthday once again! 💜'];
 let opened=false;
 async function openLetter(){if(opened)return;opened=true;$('env').classList.add('open');celebrate();await new Promise(r=>setTimeout(r,1300));$('letter').style.display='block';$('letter').scrollIntoView({behavior:'smooth',block:'center'});
 for(let i=0;i<L.length;i++){const p=document.createElement('p');if(i===L.length-1)p.className='sign';$('lp').appendChild(p);for(const ch of L[i]){p.textContent+=ch;if(!rm)await new Promise(r=>setTimeout(r,i===1||i===2?14:22))}}}
